@@ -26,7 +26,7 @@ jobs:
         run: npm ci
 
       - name: Execute javascript tests
-        run: node GithubActions/JavascriptPractice/basicTest.js
+        run: node basicTest.js
 
       - name: Upload Playwright report
         uses: actions/upload-artifact@v5
